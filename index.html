@@ -1,0 +1,25 @@
+---
+layout: default
+permalink: /
+---
+<h1>I work on making AI good at mathematics.</h1>
+
+<p>I'm Lum Jerliu, a math olympiad competitor from Kosovo studying at the University of Vienna. I spent three years improving how AI models reason about mathematics, led teams doing it, and founded ConfuciusAI.</p>
+
+<ul>
+  <li><a href="{{ '/olympiads/' | relative_url }}">Olympiads</a>: Honorable Mention at IMO 2022, Kosovo's team again in 2023, a silver medal and honorable mentions at the Iranian Geometry Olympiad.</li>
+  <li><a href="{{ '/work/' | relative_url }}#mercor">Mercor</a>: worked with leading US AI labs to make models reason better about mathematics. Promoted three times within one year. Led the top-performing team.</li>
+  <li><a href="{{ '/work/' | relative_url }}#verita">Verita AI</a>: led the Lean formalization team, scoped the first client dataset for an AI theorem-proving lab, and designed a pipeline where a model drafts each Lean 4 proof and humans close the gaps until it compiles.</li>
+  <li><a href="https://confuciusai.io/">ConfuciusAI</a>: founder. A mathematics learning platform with 31,000+ curated problems, AI hints and a handwriting scanner, now working with schools in Kosovo.</li>
+</ul>
+
+<p>Questions about any of it: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+
+{% if site.posts.size > 0 %}
+<h2>Writing</h2>
+<ul>
+  {% for post in site.posts %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> ({{ post.date | date: "%b %Y" }})</li>
+  {% endfor %}
+</ul>
+{% endif %}

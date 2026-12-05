@@ -1,0 +1,13 @@
+---
+layout: default
+title: Writing
+description: "Posts by Lum Jerliu on mathematics, computer science and learning."
+permalink: /blog/
+---
+<h1>Writing</h1>
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span class="meta">{{ post.date | date: "%b %-d, %Y" }}</span></li>
+  {% endfor %}
+</ul>
+<p class="meta"><a href="{{ '/feed.xml' | relative_url }}">Subscribe by RSS</a></p>

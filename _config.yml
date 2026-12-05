@@ -1,69 +1,52 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
+# Site settings. GitHub Pages builds this repository from the main branch.
+# Restart `jekyll serve` after editing this file.
 
-permalink: /blog/:year/:month/:day/:title/   #this was added after chatgpt help
-
-title: Lum Jerliu's Website
+title: Lum Jerliu
+tagline: Math olympiads, AI math reasoning and Lean 4
+description: >-
+  Lum Jerliu: IMO 2022 Honorable Mention, AI math reasoning at Mercor,
+  Lean 4 formalization lead at Verita AI, and founder of ConfuciusAI.
+author: Lum Jerliu
+url: "https://lumjerliu.github.io"
+baseurl: ""
+lang: en
 email: lumi.jerliu@gmail.com
-description: >- # this means to ignore newlines until "baseurl:"
-
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: Lum_Jerliu
-github_username:  Lumjerliu 
+github_username: Lumjerliu
 
-# Build settings
-theme: minima
+permalink: /blog/:year/:month/:day/:title/
+
+# Header menu, in order
+nav:
+  - title: ConfuciusAI
+    url: https://confuciusai.io/
+    external: true
+  - title: AI & Lean
+    url: /work/
+  - title: Olympiads
+    url: /olympiads/
+  - title: CV
+    url: /cv/
+  - title: Writing
+    url: /blog/
+  - title: About
+    url: /about/
+
 plugins:
   - jekyll-feed
 
 defaults:
-  -
-    scope:
+  - scope:
       path: ""
       type: "posts"
     values:
-        layout: "post"
-        author: "Lum Jerliu"
+      layout: "post"
+      author: "Lum Jerliu"
 
-incremental: false   #you can disable the watch option in your _config.yml file:(from chatgpt)
-
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
-
-
-
+exclude:
+  - Introduction.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

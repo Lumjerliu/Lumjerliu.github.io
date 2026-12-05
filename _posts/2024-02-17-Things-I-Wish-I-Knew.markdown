@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title:  "Things I Wish I Knew"
 date:   2024-02-17 16:08:00 +0100
